@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Sölufugl</title>
+<link rel="icon" href="/bird.svg" type="image/svg+xml">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<div id="start" class="start"><img src="/bird.svg" width="52" alt=""><h1>Sölufugl</h1><p>Opna vinnusvæðið…</p></div>
+<div id="shell" hidden>
+<a href="#main" class="skip">Fara í efni</a>
+<aside id="left"></aside>
+<button id="shade" hidden data-action="menu" aria-label="Loka valmynd"></button>
+<div id="work">
+<header id="top"></header>
+<main id="main" tabindex="-1"></main>
+</div>
+</div>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
