@@ -2,6 +2,12 @@
 
 Sölufugl er íslenskt sölutól fyrir Dots, Muse og Grok Bot. Það leitar í staðbundnu safni fyrirtækja og starfsstöðva, les opinbera vefi, skrifar íslensk drög og heldur utan um svör, eftirfylgni og afskráningar. Eigandinn sér um samþykki og sendingar.
 
+## Prófaðu beint í spjalli
+
+Veldu [Dots](solufugl/botar/dots.md), [Meta Muse](solufugl/botar/muse.md) eða [Grok Bot](solufugl/botar/grok.md). Láttu botninn fá skrána eða límdu innihaldið inn í spjall. Það virkar líka án aðgangs að tölvunni þinni. Prófaðu til dæmis þetta erindi.
+
+> Finndu fimm sjálfstæð kaffihús á Akureyri. Staðfestu starfsemina á eigin vef hvers fyrirtækis. Sýndu mér heimildir og hvaða tengiliðaupplýsingar þarf að kanna. Ekki senda neitt.
+
 ## Prófaðu leitina
 
 Með Python 3.12 og nýrra má prófa leitina án API-lykla.
