@@ -1,0 +1,14 @@
+{
+  "osm": "2026-12-29T21:22:51Z",
+  "overture": "2026-12-16.0",
+  "listings": 10481,
+  "merged": 2655,
+  "osm_records": 4010,
+  "ov_records": 8393,
+  "sites": 7259,
+  "roles": 991,
+  "domains": 5430,
+  "categories": 69,
+  "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors, Geofabrik, Overture Maps Foundation og gagnaveitur hennar."
+}
